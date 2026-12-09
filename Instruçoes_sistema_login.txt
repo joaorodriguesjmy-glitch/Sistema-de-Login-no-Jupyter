@@ -1,0 +1,12 @@
+# Sistema de Login no Jupyter Notebook
+
+## Como executar
+1. Baixe e abra `sistema_login_jupyter.ipynb` no Jupyter Notebook ou JupyterLab.
+2. Execute as células de cima para baixo.
+3. Na célula de instalação, aguarde a instalação de `ipywidgets`.
+4. Use a aba **Cadastro** para criar uma conta.
+5. Use a aba **Login** para entrar e o botão **Logout / Sair** para encerrar a sessão.
+
+O banco local `usuarios.db` será criado automaticamente na pasta de trabalho do notebook.
+
+Projeto para fins didáticos. As senhas são armazenadas como hash PBKDF2 com salt individual, mas a aplicação ainda precisa de controles adicionais para uso em produção.
